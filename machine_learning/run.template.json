@@ -1,0 +1,11 @@
+{
+  "batch": "Good-R005",
+  "feature_version": "Feature-Matrixv2",
+  "protocol_version": "JIIM-RF 2.3",
+  "cv_seeds": {
+    "mode": "random",
+    "outer": 1916230730,
+    "inner": 2915329447
+  },
+  "workers": 1
+}

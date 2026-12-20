@@ -1,0 +1,2236 @@
+[
+  {
+    "model": "QRC",
+    "split": "rep01_fold1",
+    "file": "weights/QRC/rep01_fold1.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Subcutaneous_pct_Tissue",
+      "SMFF_mean",
+      "SMFF_25perc",
+      "SMFF_std",
+      "Muscle_pct_Tissue",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "learning_rate": 0.03,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep01_fold1",
+    "file": "weights/Fixed_two_C/rep01_fold1.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "learning_rate": 0.03,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep01_fold2",
+    "file": "weights/QRC/rep01_fold2.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Subcutaneous_pct_Tissue",
+      "SMFF_mean",
+      "SMFF_25perc",
+      "SMFF_std",
+      "Muscle_pct_Tissue",
+      "Muscle_original_shape_Flatness",
+      "IMAT_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep01_fold2",
+    "file": "weights/Fixed_two_C/rep01_fold2.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep01_fold3",
+    "file": "weights/QRC/rep01_fold3.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Subcutaneous_pct_Tissue",
+      "SMFF_mean",
+      "SMFF_25perc",
+      "Muscle_Fat_original_firstorder_InterquartileRange",
+      "IMAT_Fat_original_firstorder_90Percentile",
+      "Subcutaneous_Fat_Fat_original_firstorder_90Percentile",
+      "Subcutaneous_Fat_Fat_original_firstorder_Kurtosis",
+      "IMAT_original_shape_Flatness",
+      "IMAT_Water_original_glcm_Correlation",
+      "Muscle_Water_original_glcm_Idmn",
+      "Muscle_Fat_original_glcm_Idmn",
+      "Subcutaneous_Fat_Water_original_glcm_Idmn",
+      "Subcutaneous_Fat_Water_original_glcm_InverseVariance",
+      "Muscle_Fat_original_glcm_MCC",
+      "Muscle_Water_original_glcm_MaximumProbability",
+      "IMAT_Fat_original_glcm_MaximumProbability",
+      "IMAT_Fat_original_glcm_ClusterShade",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "learning_rate": 0.03,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep01_fold3",
+    "file": "weights/Fixed_two_C/rep01_fold3.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "learning_rate": 0.05,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep01_fold4",
+    "file": "weights/QRC/rep01_fold4.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Subcutaneous_pct_Tissue",
+      "SMFF_mean",
+      "SMFF_25perc",
+      "SMFF_std",
+      "Muscle_pct_Tissue",
+      "Muscle_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "learning_rate": 0.05,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep01_fold4",
+    "file": "weights/Fixed_two_C/rep01_fold4.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep01_fold5",
+    "file": "weights/QRC/rep01_fold5.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "learning_rate": 0.03,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep01_fold5",
+    "file": "weights/Fixed_two_C/rep01_fold5.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "learning_rate": 0.05,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep02_fold1",
+    "file": "weights/QRC/rep02_fold1.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep02_fold1",
+    "file": "weights/Fixed_two_C/rep02_fold1.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep02_fold2",
+    "file": "weights/QRC/rep02_fold2.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Subcutaneous_pct_Tissue",
+      "SMFF_mean",
+      "SMFF_25perc",
+      "SMFF_std",
+      "Muscle_pct_Tissue",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep02_fold2",
+    "file": "weights/Fixed_two_C/rep02_fold2.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 3,
+      "learning_rate": 0.05,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep02_fold3",
+    "file": "weights/QRC/rep02_fold3.joblib",
+    "features": [
+      "Subcutaneous_pct_Tissue",
+      "SMFF_mean",
+      "SMFF_25perc",
+      "SMFF_std",
+      "Muscle_pct_Tissue",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "learning_rate": 0.05,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep02_fold3",
+    "file": "weights/Fixed_two_C/rep02_fold3.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "learning_rate": 0.03,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep02_fold4",
+    "file": "weights/QRC/rep02_fold4.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "IMAT_Water_original_glcm_Imc1",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep02_fold4",
+    "file": "weights/Fixed_two_C/rep02_fold4.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep02_fold5",
+    "file": "weights/QRC/rep02_fold5.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Subcutaneous_pct_Tissue",
+      "SMFF_mean",
+      "SMFF_25perc",
+      "SMFF_std",
+      "Muscle_pct_Tissue",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep02_fold5",
+    "file": "weights/Fixed_two_C/rep02_fold5.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep03_fold1",
+    "file": "weights/QRC/rep03_fold1.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Subcutaneous_pct_Tissue",
+      "SMFF_mean",
+      "SMFF_25perc",
+      "SMFF_std",
+      "Muscle_pct_Tissue",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "IMAT_Water_original_glcm_Correlation",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "learning_rate": 0.03,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep03_fold1",
+    "file": "weights/Fixed_two_C/rep03_fold1.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "learning_rate": 0.03,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep03_fold2",
+    "file": "weights/QRC/rep03_fold2.joblib",
+    "features": [
+      "Subcutaneous_pct_Tissue",
+      "SMFF_mean",
+      "SMFF_25perc",
+      "SMFF_std",
+      "Muscle_pct_Tissue",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep03_fold2",
+    "file": "weights/Fixed_two_C/rep03_fold2.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep03_fold3",
+    "file": "weights/QRC/rep03_fold3.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_mean",
+      "SMFF_std",
+      "Muscle_pct_Tissue",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_Fat_original_glcm_Idmn",
+      "IMAT_Water_original_glcm_Imc1",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "learning_rate": 0.03,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep03_fold3",
+    "file": "weights/Fixed_two_C/rep03_fold3.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep03_fold4",
+    "file": "weights/QRC/rep03_fold4.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Subcutaneous_pct_Tissue",
+      "SMFF_mean",
+      "SMFF_25perc",
+      "SMFF_std",
+      "Muscle_pct_Tissue",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep03_fold4",
+    "file": "weights/Fixed_two_C/rep03_fold4.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep03_fold5",
+    "file": "weights/QRC/rep03_fold5.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Subcutaneous_pct_Tissue",
+      "SMFF_mean",
+      "SMFF_std",
+      "IMAT_original_shape_Sphericity",
+      "Subcutaneous_Fat_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep03_fold5",
+    "file": "weights/Fixed_two_C/rep03_fold5.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "learning_rate": 0.05,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep04_fold1",
+    "file": "weights/QRC/rep04_fold1.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Subcutaneous_pct_Tissue",
+      "SMFF_mean",
+      "SMFF_std",
+      "Muscle_pct_Tissue",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep04_fold1",
+    "file": "weights/Fixed_two_C/rep04_fold1.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep04_fold2",
+    "file": "weights/QRC/rep04_fold2.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "learning_rate": 0.05,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep04_fold2",
+    "file": "weights/Fixed_two_C/rep04_fold2.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 3,
+      "learning_rate": 0.05,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep04_fold3",
+    "file": "weights/QRC/rep04_fold3.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Muscle_Fat_original_firstorder_Median",
+      "Muscle_Fat_original_firstorder_InterquartileRange",
+      "IMAT_Water_original_firstorder_InterquartileRange",
+      "IMAT_Water_original_firstorder_90Percentile",
+      "Muscle_Fat_original_firstorder_Skewness",
+      "Muscle_original_shape_Flatness",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "Muscle_Fat_original_glcm_Correlation",
+      "IMAT_Fat_original_glcm_Idmn",
+      "Muscle_Fat_original_glcm_Contrast",
+      "IMAT_Water_original_glcm_Imc1",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "learning_rate": 0.03,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep04_fold3",
+    "file": "weights/Fixed_two_C/rep04_fold3.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep04_fold4",
+    "file": "weights/QRC/rep04_fold4.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "IMAT_Fat_original_glcm_Idmn",
+      "IMAT_Water_original_glcm_MCC",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 3,
+      "learning_rate": 0.05,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep04_fold4",
+    "file": "weights/Fixed_two_C/rep04_fold4.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "learning_rate": 0.03,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep04_fold5",
+    "file": "weights/QRC/rep04_fold5.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 3,
+      "learning_rate": 0.05,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep04_fold5",
+    "file": "weights/Fixed_two_C/rep04_fold5.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep05_fold1",
+    "file": "weights/QRC/rep05_fold1.joblib",
+    "features": [
+      "Subcutaneous_pct_Tissue",
+      "SMFF_25perc",
+      "SMFF_std",
+      "Muscle_pct_Tissue",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 3,
+      "learning_rate": 0.05,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep05_fold1",
+    "file": "weights/Fixed_two_C/rep05_fold1.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep05_fold2",
+    "file": "weights/QRC/rep05_fold2.joblib",
+    "features": [
+      "SMFF_std",
+      "IMAT_Water_original_glcm_Correlation",
+      "IMAT_Fat_original_glcm_Idmn",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep05_fold2",
+    "file": "weights/Fixed_two_C/rep05_fold2.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep05_fold3",
+    "file": "weights/QRC/rep05_fold3.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Subcutaneous_pct_Tissue",
+      "SMFF_mean",
+      "SMFF_25perc",
+      "SMFF_std",
+      "Muscle_pct_Tissue",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep05_fold3",
+    "file": "weights/Fixed_two_C/rep05_fold3.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep05_fold4",
+    "file": "weights/QRC/rep05_fold4.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "SMFF_std",
+      "Muscle_Fat_original_glcm_Correlation",
+      "Muscle_Fat_original_glcm_ClusterShade",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep05_fold4",
+    "file": "weights/Fixed_two_C/rep05_fold4.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 3,
+      "learning_rate": 0.05,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep05_fold5",
+    "file": "weights/QRC/rep05_fold5.joblib",
+    "features": [
+      "Subcutaneous_pct_Tissue",
+      "SMFF_mean",
+      "SMFF_std",
+      "Muscle_pct_Tissue",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep05_fold5",
+    "file": "weights/Fixed_two_C/rep05_fold5.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep06_fold1",
+    "file": "weights/QRC/rep06_fold1.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep06_fold1",
+    "file": "weights/Fixed_two_C/rep06_fold1.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep06_fold2",
+    "file": "weights/QRC/rep06_fold2.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep06_fold2",
+    "file": "weights/Fixed_two_C/rep06_fold2.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep06_fold3",
+    "file": "weights/QRC/rep06_fold3.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Subcutaneous_pct_Tissue",
+      "SMFF_25perc",
+      "SMFF_std",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep06_fold3",
+    "file": "weights/Fixed_two_C/rep06_fold3.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep06_fold4",
+    "file": "weights/QRC/rep06_fold4.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Subcutaneous_pct_Tissue",
+      "SMFF_mean",
+      "SMFF_25perc",
+      "SMFF_std",
+      "Muscle_pct_Tissue",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep06_fold4",
+    "file": "weights/Fixed_two_C/rep06_fold4.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep06_fold5",
+    "file": "weights/QRC/rep06_fold5.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Subcutaneous_pct_Tissue",
+      "SMFF_mean",
+      "SMFF_25perc",
+      "SMFF_std",
+      "Muscle_pct_Tissue",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep06_fold5",
+    "file": "weights/Fixed_two_C/rep06_fold5.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep07_fold1",
+    "file": "weights/QRC/rep07_fold1.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Subcutaneous_pct_Tissue",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep07_fold1",
+    "file": "weights/Fixed_two_C/rep07_fold1.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "learning_rate": 0.05,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep07_fold2",
+    "file": "weights/QRC/rep07_fold2.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "Muscle_Fat_original_glcm_ClusterShade",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "learning_rate": 0.03,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep07_fold2",
+    "file": "weights/Fixed_two_C/rep07_fold2.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 3,
+      "learning_rate": 0.05,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep07_fold3",
+    "file": "weights/QRC/rep07_fold3.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Subcutaneous_pct_Tissue",
+      "SMFF_25perc",
+      "SMFF_std",
+      "IMAT_original_shape_Flatness",
+      "Muscle_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep07_fold3",
+    "file": "weights/Fixed_two_C/rep07_fold3.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep07_fold4",
+    "file": "weights/QRC/rep07_fold4.joblib",
+    "features": [
+      "Subcutaneous_pct_Tissue",
+      "SMFF_mean",
+      "SMFF_25perc",
+      "SMFF_std",
+      "Muscle_pct_Tissue",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep07_fold4",
+    "file": "weights/Fixed_two_C/rep07_fold4.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep07_fold5",
+    "file": "weights/QRC/rep07_fold5.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Subcutaneous_Fat_Fat_original_glcm_DifferenceVariance",
+      "IMAT_Water_original_glcm_Imc1",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 3,
+      "learning_rate": 0.05,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep07_fold5",
+    "file": "weights/Fixed_two_C/rep07_fold5.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep08_fold1",
+    "file": "weights/QRC/rep08_fold1.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Subcutaneous_pct_Tissue",
+      "SMFF_mean",
+      "SMFF_25perc",
+      "SMFF_std",
+      "Muscle_pct_Tissue",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "IMAT_Water_original_glcm_Correlation",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep08_fold1",
+    "file": "weights/Fixed_two_C/rep08_fold1.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 3,
+      "learning_rate": 0.05,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep08_fold2",
+    "file": "weights/QRC/rep08_fold2.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Muscle_Water_original_firstorder_Variance",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "learning_rate": 0.03,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep08_fold2",
+    "file": "weights/Fixed_two_C/rep08_fold2.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep08_fold3",
+    "file": "weights/QRC/rep08_fold3.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Subcutaneous_pct_Tissue",
+      "SMFF_mean",
+      "SMFF_std",
+      "Muscle_pct_Tissue",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "learning_rate": 0.03,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep08_fold3",
+    "file": "weights/Fixed_two_C/rep08_fold3.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep08_fold4",
+    "file": "weights/QRC/rep08_fold4.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Subcutaneous_pct_Tissue",
+      "SMFF_mean",
+      "SMFF_25perc",
+      "SMFF_std",
+      "Muscle_pct_Tissue",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep08_fold4",
+    "file": "weights/Fixed_two_C/rep08_fold4.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep08_fold5",
+    "file": "weights/QRC/rep08_fold5.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Subcutaneous_pct_Tissue",
+      "SMFF_mean",
+      "SMFF_25perc",
+      "SMFF_std",
+      "Muscle_pct_Tissue",
+      "IMAT_original_shape_Sphericity",
+      "Muscle_Fat_original_glcm_Contrast",
+      "IMAT_Water_original_glcm_Imc1",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "learning_rate": 0.05,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep08_fold5",
+    "file": "weights/Fixed_two_C/rep08_fold5.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep09_fold1",
+    "file": "weights/QRC/rep09_fold1.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Subcutaneous_pct_Tissue",
+      "SMFF_mean",
+      "SMFF_25perc",
+      "SMFF_std",
+      "Muscle_pct_Tissue",
+      "Muscle_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep09_fold1",
+    "file": "weights/Fixed_two_C/rep09_fold1.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep09_fold2",
+    "file": "weights/QRC/rep09_fold2.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Subcutaneous_pct_Tissue",
+      "SMFF_mean",
+      "SMFF_std",
+      "IMAT_original_shape_Flatness",
+      "IMAT_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 3,
+      "learning_rate": 0.05,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep09_fold2",
+    "file": "weights/Fixed_two_C/rep09_fold2.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "learning_rate": 0.05,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep09_fold3",
+    "file": "weights/QRC/rep09_fold3.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Subcutaneous_pct_Tissue",
+      "SMFF_mean",
+      "SMFF_25perc",
+      "SMFF_std",
+      "Muscle_pct_Tissue",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep09_fold3",
+    "file": "weights/Fixed_two_C/rep09_fold3.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "learning_rate": 0.03,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep09_fold4",
+    "file": "weights/QRC/rep09_fold4.joblib",
+    "features": [
+      "Subcutaneous_pct_Tissue",
+      "SMFF_mean",
+      "SMFF_25perc",
+      "SMFF_std",
+      "Muscle_pct_Tissue",
+      "Muscle_Water_original_firstorder_Skewness",
+      "Muscle_Fat_original_firstorder_Skewness",
+      "IMAT_original_shape_Flatness",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "Muscle_Fat_original_glcm_Contrast",
+      "IMAT_Water_original_glcm_Imc1",
+      "IMAT_Fat_original_glcm_Imc1",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "learning_rate": 0.05,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep09_fold4",
+    "file": "weights/Fixed_two_C/rep09_fold4.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "learning_rate": 0.05,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep09_fold5",
+    "file": "weights/QRC/rep09_fold5.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Muscle_Fat_original_glcm_Idmn",
+      "IMAT_Water_original_glcm_Imc1",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep09_fold5",
+    "file": "weights/Fixed_two_C/rep09_fold5.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep10_fold1",
+    "file": "weights/QRC/rep10_fold1.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Subcutaneous_pct_Tissue",
+      "SMFF_mean",
+      "SMFF_25perc",
+      "SMFF_std",
+      "Muscle_pct_Tissue",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "learning_rate": 0.03,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep10_fold1",
+    "file": "weights/Fixed_two_C/rep10_fold1.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep10_fold2",
+    "file": "weights/QRC/rep10_fold2.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Subcutaneous_pct_Tissue",
+      "SMFF_25perc",
+      "SMFF_std",
+      "Muscle_pct_Tissue",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep10_fold2",
+    "file": "weights/Fixed_two_C/rep10_fold2.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep10_fold3",
+    "file": "weights/QRC/rep10_fold3.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Subcutaneous_pct_Tissue",
+      "SMFF_mean",
+      "SMFF_std",
+      "Muscle_pct_Tissue",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "IMAT_Water_original_glcm_Imc1",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "learning_rate": 0.05,
+      "n_estimators": 150,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep10_fold3",
+    "file": "weights/Fixed_two_C/rep10_fold3.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep10_fold4",
+    "file": "weights/QRC/rep10_fold4.joblib",
+    "features": [
+      "Subcutaneous_pct_Tissue",
+      "SMFF_mean",
+      "SMFF_25perc",
+      "SMFF_std",
+      "Muscle_pct_Tissue",
+      "Muscle_original_shape_Sphericity",
+      "IMAT_original_shape_Sphericity",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep10_fold4",
+    "file": "weights/Fixed_two_C/rep10_fold4.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "QRC",
+    "split": "rep10_fold5",
+    "file": "weights/QRC/rep10_fold5.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "Subcutaneous_pct_Tissue",
+      "SMFF_mean",
+      "SMFF_std",
+      "Muscle_pct_Tissue",
+      "IMAT_Water_original_glcm_Correlation",
+      "IMAT_Water_original_glcm_Idmn",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  {
+    "model": "Fixed_two_C",
+    "split": "rep10_fold5",
+    "file": "weights/Fixed_two_C/rep10_fold5.joblib",
+    "features": [
+      "IMAT_to_Muscle_Ratio_pct",
+      "SMFF_25perc",
+      "Age",
+      "Sex",
+      "BMI"
+    ],
+    "parameters": {
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "learning_rate": 0.03,
+      "n_estimators": 250,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  }
+]

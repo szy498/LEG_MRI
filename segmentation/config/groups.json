@@ -1,0 +1,173 @@
+{
+  "A1_no_gate": {
+    "parameters": 155898662,
+    "batch": 6,
+    "patch": [
+      256,
+      32,
+      256
+    ],
+    "imat_ce": 1.35,
+    "auxiliary": true,
+    "transformer": true,
+    "kind": "dfa",
+    "attention": false,
+    "safety_belt": true,
+    "boundary_probability": 0.3,
+    "updates_per_epoch": 250,
+    "trainer": "nnUNetTrainerFormalNoGate",
+    "plans": "Formal7"
+  },
+  "A2_no_belt": {
+    "parameters": 155898662,
+    "batch": 6,
+    "patch": [
+      256,
+      32,
+      256
+    ],
+    "imat_ce": 1.35,
+    "auxiliary": true,
+    "transformer": true,
+    "kind": "dfa",
+    "attention": true,
+    "safety_belt": false,
+    "boundary_probability": 0.3,
+    "updates_per_epoch": 250,
+    "trainer": "nnUNetTrainerFormalNoBelt",
+    "plans": "Formal7"
+  },
+  "A3_no_boundary": {
+    "parameters": 155898662,
+    "batch": 6,
+    "patch": [
+      256,
+      32,
+      256
+    ],
+    "imat_ce": 1.35,
+    "auxiliary": true,
+    "transformer": true,
+    "kind": "dfa",
+    "attention": true,
+    "safety_belt": true,
+    "boundary_probability": 0,
+    "updates_per_epoch": 250,
+    "trainer": "nnUNetTrainerFormalNoBoundary",
+    "plans": "Formal7"
+  },
+  "M0_nnunet": {
+    "parameters": 30462457,
+    "batch": 6,
+    "patch": [
+      256,
+      32,
+      256
+    ],
+    "imat_ce": 1.0,
+    "auxiliary": false,
+    "transformer": false,
+    "kind": "nnunet",
+    "attention": false,
+    "safety_belt": false,
+    "boundary_probability": 0,
+    "updates_per_epoch": 250,
+    "trainer": "nnUNetTrainerFormalNNUNet",
+    "plans": "Formal6"
+  },
+  "M1_cnn_bt": {
+    "parameters": 44701822,
+    "batch": 6,
+    "patch": [
+      256,
+      32,
+      256
+    ],
+    "imat_ce": 1.35,
+    "auxiliary": false,
+    "transformer": false,
+    "kind": "dfa",
+    "attention": false,
+    "safety_belt": false,
+    "boundary_probability": 0.3,
+    "updates_per_epoch": 250,
+    "trainer": "nnUNetTrainerFormalCNNBT",
+    "plans": "Formal7"
+  },
+  "M2_transunet": {
+    "parameters": 116225280,
+    "batch": 6,
+    "patch": [
+      256,
+      32,
+      256
+    ],
+    "imat_ce": 1.5,
+    "auxiliary": false,
+    "transformer": true,
+    "kind": "official_transunet",
+    "attention": false,
+    "safety_belt": false,
+    "boundary_probability": 0,
+    "updates_per_epoch": 250,
+    "trainer": "nnUNetTrainerFormalTransUNet",
+    "plans": "Formal6"
+  },
+  "M3_cnn_dfa": {
+    "parameters": 70282470,
+    "batch": 6,
+    "patch": [
+      256,
+      32,
+      256
+    ],
+    "imat_ce": 1.35,
+    "auxiliary": true,
+    "transformer": false,
+    "kind": "dfa",
+    "attention": true,
+    "safety_belt": true,
+    "boundary_probability": 0.3,
+    "updates_per_epoch": 250,
+    "trainer": "nnUNetTrainerFormalCNNDFA",
+    "plans": "Formal7"
+  },
+  "M4_trans_bt": {
+    "parameters": 130318014,
+    "batch": 6,
+    "patch": [
+      256,
+      32,
+      256
+    ],
+    "imat_ce": 1.35,
+    "auxiliary": false,
+    "transformer": true,
+    "kind": "dfa",
+    "attention": false,
+    "safety_belt": false,
+    "boundary_probability": 0.3,
+    "updates_per_epoch": 250,
+    "trainer": "nnUNetTrainerFormalTransBT",
+    "plans": "Formal7"
+  },
+  "M5_trans_dfa": {
+    "parameters": 155898662,
+    "batch": 6,
+    "patch": [
+      256,
+      32,
+      256
+    ],
+    "imat_ce": 1.35,
+    "auxiliary": true,
+    "transformer": true,
+    "kind": "dfa",
+    "attention": true,
+    "safety_belt": true,
+    "boundary_probability": 0.3,
+    "updates_per_epoch": 250,
+    "trainer": "nnUNetTrainerFormalTransDFA",
+    "plans": "Formal7"
+  }
+}
