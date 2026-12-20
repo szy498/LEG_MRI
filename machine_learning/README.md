@@ -1,10 +1,14 @@
-# Good-R005 machine learning
+# Machine learning
 
 The primary analysis uses five outer folds repeated ten times and five inner
 folds repeated twice. The scripts regenerate the splits from local inputs and
 the seeds in `run.template.json`. Within each fitting partition they apply
 training-only feature screening and nomination, then select candidates and
 hyperparameters by inner validation. Clinical variables are age, sex and BMI.
+The seven primary input strategies combine quantitative MRI (Q), radiomics
+(R), and clinical variables (C). Radiomic OOB nominations use a reference
+random forest. XGBoost selects a panel from the candidate rules using its own
+inner validation scores.
 
 ## Predict for new feature rows
 
@@ -19,10 +23,10 @@ python machine_learning/predict.py --input /path/to/features.csv --output /path/
 original AUC-optimized XGBoost bundle. Supply those columns with the same
 units and encoding as the training inputs. The prediction script applies each
 bundle's saved preprocessing and averages its positive-class probabilities
-across the 50 fits for each strategy. This is inference on new rows; the
-study's out-of-fold estimates use ten eligible held-out predictions per
-participant. Fixed two + Clinical uses the IMAT-to-muscle ratio, SMFF P25,
-age, sex and BMI.
+across the 50 fits for each strategy. The output columns are
+`QRC_probability` and `Fixed_two_C_probability`. Study out-of-fold estimates
+use ten eligible held-out predictions per participant. Fixed two + Clinical
+uses the IMAT-to-muscle ratio, SMFF P25, age, sex and BMI.
 
 ## Refit with authorized local inputs
 
@@ -45,13 +49,14 @@ python /path/to/run/program/pipeline.py resume /path/to/run
 The pipeline writes split records, fitted models, predictions and statistics
 to the working directory. Set `LEG_MRI_EXCLUDED_PARTICIPANT` locally only
 when running the prespecified individual-exclusion analysis. After the core
-pipeline, `11_HbA1c_benchmark/Code/fit_benchmark.py` fits the benchmarking
+pipeline, `hba1c_benchmark/Code/fit_benchmark.py` fits the benchmarking
 models and `analyze_benchmark.py` computes the paired comparisons. The
 XGBoost supplement and fixed-two sensitivity scripts use the corresponding
 core outputs from the same run.
 
-Use `11_HbA1c_benchmark/Code/compare_mri_to_hba1c.py` for the three
+Use `hba1c_benchmark/Code/compare_mri_to_hba1c.py` for the three
 MRI-only versus modeled HbA1c comparisons. Pass the local study run as
 `--run`, its curated `03_Source_Data_and_Audit` directory as `--curated`,
-and a separate working directory as `--output`. The fixed-two summary
+and a separate working directory as `--output`. Pass `--benchmark-records`
+if the benchmarking tables are stored separately. The fixed-two summary
 accepts the archived six-comparison family through `--paired-family`.

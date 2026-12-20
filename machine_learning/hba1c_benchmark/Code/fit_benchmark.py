@@ -66,7 +66,7 @@ def run_fold(index):
                 d=train_test[kind];s=d[(d.strategy==NAMES[code])&(d.objective==obj)].set_index('patient_id').loc[ids[split[keyidx]]]
                 np.testing.assert_array_equal(s.outcome,targets[split[keyidx]])
                 values.append(s.p.to_numpy())
-            register(code,obj,k,fs,r['inner_auc'],r['inner_logloss'],*values,path,'archived Good-R005',r['chosen_route'])
+            register(code,obj,k,fs,r['inner_auc'],r['inner_logloss'],*values,path,'core model archive',r['chosen_route'])
             if code in INPUTS:by_config[code,k]=(*values,path)
         score,audit=fixed_scores(data,split,alg);inner.append(audit.assign(**tag))
         for code,fs in INPUTS.items():

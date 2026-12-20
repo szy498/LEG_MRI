@@ -1,18 +1,18 @@
 {
-    "channel_names": {
-        "0": "Water",
-        "1": "Fat",
-        "2": "FF"
-    },
-    "labels": {
-        "background": 0,
-        "IMAT": 1,
-        "SAT": 2,
-        "muscle": 3,
-        "bone": 4
-    },
-    "numTraining": 104,
-    "file_ending": ".nii.gz",
-    "name": "Dataset512_ThighFormalJoint",
-    "description": "Physician-confirmed native ROIs; source 29 slices, public 11 slices; subject-grouped nested splits"
+  "channel_names": {
+    "0": "Water",
+    "1": "Fat",
+    "2": "FF"
+  },
+  "labels": {
+    "background": 0,
+    "IMAT": 1,
+    "SAT": 2,
+    "muscle": 3,
+    "bone": 4
+  },
+  "numTraining": 104,
+  "file_ending": ".nii.gz",
+  "name": "Dataset512_ThighDixon",
+  "description": "Aligned Water, Fat and FF mid-thigh MRI with four tissue labels."
 }

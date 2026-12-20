@@ -29,10 +29,15 @@ preprocessing and returns a mask on the input grid. Labels are 0 background,
 
 `code/formal_trainer.py` and `code/nnUNetTrainerIMAT15.py` define the nnU-Net
 trainers. The primary trainer is `nnUNetTrainerFormalTransDFA` with
-`config/Formal7.json`. Register the base trainer and the formal trainer in
-your isolated nnU-Net environment, and make this repository's
-`segmentation/code` importable there. For Transformer initialization during
+`config/ThighDixonSevenStage.json`. Use `config/dataset.json` as a template
+and set the dataset name and training count to match your inputs. Use the
+same dataset name in the plans file. Place the plans in the matching
+preprocessed dataset directory. Put both trainer files in the isolated
+environment's `nnunetv2/training/nnUNetTrainer/` directory and add
+`segmentation/code` to `PYTHONPATH`. For Transformer initialization during
 training, set `LEG_MRI_TRANSUNET_PRETRAINED` to the upstream
 `R50+ViT-B_16.npz` file. Training requires local masks, preprocessing and
 subject partitions. For the official 3D TransUNet comparison, install
-`fvcore` as well.
+`fvcore` as well. An all-development refit requires
+`FORMAL_REFIT_SCHEDULE` to point to a JSON file with epoch-wise
+`learning_rates`.

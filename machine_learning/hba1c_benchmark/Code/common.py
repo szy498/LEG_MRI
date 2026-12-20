@@ -1,4 +1,4 @@
-"""Good-R005 HbA1c supplement. All paths are relative to the saved run."""
+"""HbA1c benchmark. All paths are relative to the saved run."""
 import os
 for variable in ('OMP_NUM_THREADS','MKL_NUM_THREADS','OPENBLAS_NUM_THREADS','NUMEXPR_NUM_THREADS'):
     os.environ[variable]='1'

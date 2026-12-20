@@ -1,7 +1,7 @@
 {
-  "batch": "Good-R005",
-  "feature_version": "Feature-Matrixv2",
-  "protocol_version": "JIIM-RF 2.3",
+  "batch": "Thigh MRI classification",
+  "feature_version": "quantitative MRI and radiomics",
+  "protocol_version": "nested MRI classification",
   "cv_seeds": {
     "mode": "random",
     "outer": 1916230730,

@@ -1,4 +1,4 @@
-"""Protocol JIIM-RF 2.3. Column and search priorities are fixed before fitting."""
+"""Protocol nested MRI classification. Column and search priorities are fixed before fitting."""
 from pathlib import Path
 import os,sys,json,gzip,itertools
 for name in ('OMP_NUM_THREADS','MKL_NUM_THREADS','OPENBLAS_NUM_THREADS','NUMEXPR_NUM_THREADS'):
@@ -6,7 +6,7 @@ for name in ('OMP_NUM_THREADS','MKL_NUM_THREADS','OPENBLAS_NUM_THREADS','NUMEXPR
 import numpy as np
 import pandas as pd
 
-VERSION='JIIM-RF 2.3'
+VERSION='nested MRI classification'
 PLAN_CV_SEEDS={'mode':'plan','outer':42,'inner':7}
 
 def validation_seeds(mode,outer):

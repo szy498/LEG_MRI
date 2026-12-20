@@ -1,5 +1,5 @@
 {
-  "A1_no_gate": {
+  "TransUNet-DFA without attention gates": {
     "parameters": 155898662,
     "batch": 6,
     "patch": [
@@ -16,9 +16,9 @@
     "boundary_probability": 0.3,
     "updates_per_epoch": 250,
     "trainer": "nnUNetTrainerFormalNoGate",
-    "plans": "Formal7"
+    "plans": "ThighDixonSevenStage"
   },
-  "A2_no_belt": {
+  "TransUNet-DFA without the boundary band": {
     "parameters": 155898662,
     "batch": 6,
     "patch": [
@@ -35,9 +35,9 @@
     "boundary_probability": 0.3,
     "updates_per_epoch": 250,
     "trainer": "nnUNetTrainerFormalNoBelt",
-    "plans": "Formal7"
+    "plans": "ThighDixonSevenStage"
   },
-  "A3_no_boundary": {
+  "TransUNet-DFA without interface sampling": {
     "parameters": 155898662,
     "batch": 6,
     "patch": [
@@ -54,9 +54,9 @@
     "boundary_probability": 0,
     "updates_per_epoch": 250,
     "trainer": "nnUNetTrainerFormalNoBoundary",
-    "plans": "Formal7"
+    "plans": "ThighDixonSevenStage"
   },
-  "M0_nnunet": {
+  "nnU-Net v2": {
     "parameters": 30462457,
     "batch": 6,
     "patch": [
@@ -73,9 +73,9 @@
     "boundary_probability": 0,
     "updates_per_epoch": 250,
     "trainer": "nnUNetTrainerFormalNNUNet",
-    "plans": "Formal6"
+    "plans": "ThighDixonSixStage"
   },
-  "M1_cnn_bt": {
+  "CNN single decoder": {
     "parameters": 44701822,
     "batch": 6,
     "patch": [
@@ -92,9 +92,9 @@
     "boundary_probability": 0.3,
     "updates_per_epoch": 250,
     "trainer": "nnUNetTrainerFormalCNNBT",
-    "plans": "Formal7"
+    "plans": "ThighDixonSevenStage"
   },
-  "M2_transunet": {
+  "3D TransUNet": {
     "parameters": 116225280,
     "batch": 6,
     "patch": [
@@ -111,9 +111,9 @@
     "boundary_probability": 0,
     "updates_per_epoch": 250,
     "trainer": "nnUNetTrainerFormalTransUNet",
-    "plans": "Formal6"
+    "plans": "ThighDixonSixStage"
   },
-  "M3_cnn_dfa": {
+  "CNN-DFA": {
     "parameters": 70282470,
     "batch": 6,
     "patch": [
@@ -130,9 +130,9 @@
     "boundary_probability": 0.3,
     "updates_per_epoch": 250,
     "trainer": "nnUNetTrainerFormalCNNDFA",
-    "plans": "Formal7"
+    "plans": "ThighDixonSevenStage"
   },
-  "M4_trans_bt": {
+  "TransUNet single decoder": {
     "parameters": 130318014,
     "batch": 6,
     "patch": [
@@ -149,9 +149,9 @@
     "boundary_probability": 0.3,
     "updates_per_epoch": 250,
     "trainer": "nnUNetTrainerFormalTransBT",
-    "plans": "Formal7"
+    "plans": "ThighDixonSevenStage"
   },
-  "M5_trans_dfa": {
+  "TransUNet-DFA": {
     "parameters": 155898662,
     "batch": 6,
     "patch": [
@@ -168,6 +168,6 @@
     "boundary_probability": 0.3,
     "updates_per_epoch": 250,
     "trainer": "nnUNetTrainerFormalTransDFA",
-    "plans": "Formal7"
+    "plans": "ThighDixonSevenStage"
   }
 }
